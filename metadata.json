@@ -1,0 +1,6 @@
+{
+  "name": "Spanish Pretérito Perfecto Learning",
+  "description": "Interactive Spanish school application for learning the Pretérito Perfecto grammatical tense with clicked Armenian translations, a text-based quiz, and 5 interactive games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
